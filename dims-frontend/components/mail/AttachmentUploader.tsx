@@ -8,8 +8,7 @@
 // - Validates file size: 20MB per file, 50MB total per message
 // - Shows error Toast on validation failure
 // - Shows uploaded files list with remove button
-
 export default function AttachmentUploader() {
-  // TODO: Implement
+   TODO: Implement
   return null;
 }
